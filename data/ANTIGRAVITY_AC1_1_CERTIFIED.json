@@ -1,0 +1,9027 @@
+{
+  "QPU": false,
+  "all_passed": true,
+  "bposd_frozen_config": {
+    "bp_method": "minimum_sum",
+    "max_iter": 30,
+    "ms_scaling_factor": 0.625,
+    "osd_method": "OSD_0",
+    "osd_order": 0
+  },
+  "bposd_sensitivity_config": {
+    "bp_method": "minimum_sum",
+    "max_iter": 30,
+    "ms_scaling_factor": 0.625,
+    "osd_method": "OSD_CS",
+    "osd_order": 4
+  },
+  "checks": {
+    "all_45_matched_sim_points_completed": true,
+    "all_5_codes_verified_k_and_css": true,
+    "all_5_osd_cs4_sensitivity_points_completed": true,
+    "all_5_schedule_files_written": true,
+    "all_9_configs_pass_zero_fault_and_injected_logical_controls": true
+  },
+  "clay_proof": 0,
+  "comparison_summary_p001_p002": {
+    "AGY-BB-144-16-12-w8_naive": {
+      "block_fail_rate_p001": 0.027333,
+      "block_fail_rate_p002": 0.333,
+      "depth": 12,
+      "direct_marginal_p001": 0.014021,
+      "direct_marginal_p002": 0.16525,
+      "wilson95_p001": [
+        0.022076,
+        0.0338
+      ],
+      "wilson95_p002": [
+        0.312683,
+        0.353957
+      ]
+    },
+    "AGY-BB-144-16-12-w8_opt": {
+      "block_fail_rate_p001": 0.000333,
+      "block_fail_rate_p002": 0.005,
+      "depth": 8,
+      "direct_marginal_p001": 0.000188,
+      "direct_marginal_p002": 0.002781,
+      "wilson95_p001": [
+        5.9e-05,
+        0.001886
+      ],
+      "wilson95_p002": [
+        0.002718,
+        0.00918
+      ]
+    },
+    "AGY-BB-192-24-12-w8_naive": {
+      "block_fail_rate_p001": 0.004,
+      "block_fail_rate_p002": 0.203,
+      "depth": 12,
+      "direct_marginal_p001": 0.001708,
+      "direct_marginal_p002": 0.098917,
+      "wilson95_p001": [
+        0.00229,
+        0.006979
+      ],
+      "wilson95_p002": [
+        0.185949,
+        0.22119
+      ]
+    },
+    "AGY-BB-192-24-12-w8_opt": {
+      "block_fail_rate_p001": 0.0,
+      "block_fail_rate_p002": 0.001,
+      "depth": 8,
+      "direct_marginal_p001": 0.0,
+      "direct_marginal_p002": 0.000417,
+      "wilson95_p001": [
+        0.0,
+        0.001279
+      ],
+      "wilson95_p002": [
+        0.000274,
+        0.003639
+      ]
+    },
+    "IBM-Gross-144-12-12-w6_opt": {
+      "block_fail_rate_p001": 0.0,
+      "block_fail_rate_p002": 0.002,
+      "depth": 7,
+      "direct_marginal_p001": 0.0,
+      "direct_marginal_p002": 0.001083,
+      "wilson95_p001": [
+        0.0,
+        0.001279
+      ],
+      "wilson95_p002": [
+        0.000778,
+        0.005131
+      ]
+    },
+    "LYG-144-16-10-w8_naive": {
+      "block_fail_rate_p001": 0.106667,
+      "block_fail_rate_p002": 0.5665,
+      "depth": 12,
+      "direct_marginal_p001": 0.043792,
+      "direct_marginal_p002": 0.255219,
+      "wilson95_p001": [
+        0.096119,
+        0.11822
+      ],
+      "wilson95_p002": [
+        0.544675,
+        0.58807
+      ]
+    },
+    "LYG-144-16-10-w8_opt": {
+      "block_fail_rate_p001": 0.000667,
+      "block_fail_rate_p002": 0.0135,
+      "depth": 8,
+      "direct_marginal_p001": 0.000312,
+      "direct_marginal_p002": 0.0065,
+      "wilson95_p001": [
+        0.000183,
+        0.002428
+      ],
+      "wilson95_p002": [
+        0.009294,
+        0.019571
+      ]
+    },
+    "Symons-144-14-14-w8_naive": {
+      "block_fail_rate_p001": 0.011333,
+      "block_fail_rate_p002": 0.247,
+      "depth": 12,
+      "direct_marginal_p001": 0.005881,
+      "direct_marginal_p002": 0.121679,
+      "wilson95_p001": [
+        0.008122,
+        0.015795
+      ],
+      "wilson95_p002": [
+        0.228596,
+        0.266374
+      ]
+    },
+    "Symons-144-14-14-w8_opt": {
+      "block_fail_rate_p001": 0.0,
+      "block_fail_rate_p002": 0.004,
+      "depth": 8,
+      "direct_marginal_p001": 0.0,
+      "direct_marginal_p002": 0.001893,
+      "wilson95_p001": [
+        0.0,
+        0.001279
+      ],
+      "wilson95_p002": [
+        0.002028,
+        0.007873
+      ]
+    }
+  },
+  "honest_scientific_verdict": "WEIGHT6_IBM_GROSS_STILL_WINS_BOTH_BLOCK_AND_MARGINAL_AT_P001_DESPITE_OPT_D8_SCHEDULES",
+  "mandatory_controls": [
+    {
+      "all_controls_pass": true,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "opt",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "opt",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "naive",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "opt",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "naive",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "Symons-144-14-14-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "opt",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "Symons-144-14-14-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "naive",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "LYG-144-16-10-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "opt",
+      "zero_fault_control_ok": true
+    },
+    {
+      "all_controls_pass": true,
+      "code_id": "LYG-144-16-10-w8",
+      "css_ok": true,
+      "full_xz_dem_zero_nondeterministic_ok": true,
+      "injected_logical_control_ok": true,
+      "k_ok": true,
+      "schedule": "naive",
+      "zero_fault_control_ok": true
+    }
+  ],
+  "milestone": "AC1.1",
+  "noise_model": "Standard circuit-level depolarizing: p_1Q = p_2Q = p_idle = p_SPAM = p (full X+Z ancilla circuits; Z-check CSS detectors)",
+  "opt_improves_over_naive_at_p002": true,
+  "osd_cs4_sensitivity_p001": [
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.007624
+      ],
+      "block_fails": 0,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_CS4",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 11448,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261299,
+      "shots": 500,
+      "wall_s": 124.12
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.007624
+      ],
+      "block_fails": 0,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_CS4",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261299,
+      "shots": 500,
+      "wall_s": 521.8
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.007624
+      ],
+      "block_fails": 0,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "decoder_tag": "OSD_CS4",
+      "depth": 7,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 8784,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261299,
+      "shots": 500,
+      "wall_s": 60.43
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.007624
+      ],
+      "block_fails": 0,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_CS4",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261299,
+      "shots": 500,
+      "wall_s": 138.14
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.007624
+      ],
+      "block_fails": 0,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_CS4",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261299,
+      "shots": 500,
+      "wall_s": 227.96
+    }
+  ],
+  "p_grid": [
+    0.0005,
+    0.001,
+    0.002,
+    0.003,
+    0.004
+  ],
+  "rounds": 12,
+  "schedules": {
+    "AGY-BB-144-16-12-w8": {
+      "A": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "code_d": 12,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "k": 16,
+      "l": 12,
+      "m": 6,
+      "n": 144,
+      "naive_schedule": {
+        "d_circ_ub_3rd": 12,
+        "depth": 12,
+        "fault_propagation": {
+          "depth": 12,
+          "idle_slots_per_qubit_per_round": 4,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            0,
+            4
+          ],
+          "mid_z_hook_split": [
+            0,
+            4
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                2,
+                1
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                5,
+                3
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                4
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                2
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                5
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                4,
+                3
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    5,
+                    3
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    5,
+                    3
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                4
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                1
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                8,
+                3
+              ],
+              "t": 7
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 8
+            },
+            {
+              "blk": "R",
+              "shift": [
+                10,
+                5
+              ],
+              "t": 9
+            },
+            {
+              "blk": "R",
+              "shift": [
+                7,
+                3
+              ],
+              "t": 10
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 11
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 7,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 8,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 9,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 10,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ]
+        },
+        "tXL": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "tXR": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZL": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZR": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "opt_schedule": {
+        "d_circ_ub_3rd": 12,
+        "depth": 8,
+        "fault_propagation": {
+          "depth": 8,
+          "idle_slots_per_qubit_per_round": 0,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            2,
+            2
+          ],
+          "mid_z_hook_split": [
+            2,
+            2
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                5,
+                3
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                2,
+                1
+              ],
+              "t": 1
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                2
+              ],
+              "t": 2
+            },
+            {
+              "blk": "R",
+              "shift": [
+                4,
+                3
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                5
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                4
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 5,
+              "right_wt": 3
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 3,
+              "right_wt": 1
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 2,
+              "right_wt": 0
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 1,
+              "raw_wt": 1,
+              "right_wt": 0
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 0
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                4
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 3
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                1
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                8,
+                3
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                10,
+                5
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                7,
+                3
+              ],
+              "t": 7
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 4,
+              "raw_wt": 7,
+              "right_wt": 3
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 4,
+              "raw_wt": 6,
+              "right_wt": 2
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 3,
+              "raw_wt": 5,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    7,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ]
+        },
+        "screen_4rd_p0025_block_fail": 0.012,
+        "tXL": [
+          6,
+          1,
+          0,
+          7
+        ],
+        "tXR": [
+          5,
+          2,
+          4,
+          3
+        ],
+        "tZL": [
+          3,
+          2,
+          4,
+          5
+        ],
+        "tZR": [
+          1,
+          6,
+          7,
+          0
+        ]
+      },
+      "schedules_screened_4rd_p0025": 16,
+      "source": "Antigravity R24 Z1 / Codex ADDENDUM_01 exact d=12",
+      "valid_schedules_found_by_depth": {
+        "10": 32,
+        "8": 32,
+        "9": 32
+      },
+      "w": 8
+    },
+    "AGY-BB-192-24-12-w8": {
+      "A": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "B": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "code_d": 12,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "k": 24,
+      "l": 12,
+      "m": 8,
+      "n": 192,
+      "naive_schedule": {
+        "d_circ_ub_3rd": 12,
+        "depth": 12,
+        "fault_propagation": {
+          "depth": 12,
+          "idle_slots_per_qubit_per_round": 4,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            0,
+            4
+          ],
+          "mid_z_hook_split": [
+            0,
+            4
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                2,
+                1
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                2,
+                4
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                6
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                2
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                4,
+                2
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                6,
+                1
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    2,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    2,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    4,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                6
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                8,
+                6
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                6,
+                7
+              ],
+              "t": 7
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 8
+            },
+            {
+              "blk": "R",
+              "shift": [
+                10,
+                7
+              ],
+              "t": 9
+            },
+            {
+              "blk": "R",
+              "shift": [
+                10,
+                4
+              ],
+              "t": 10
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 11
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    6,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    6,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    6,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 7,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 8,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    10,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 9,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 10,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ]
+        },
+        "tXL": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "tXR": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZL": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZR": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "opt_schedule": {
+        "d_circ_ub_3rd": 12,
+        "depth": 8,
+        "fault_propagation": {
+          "depth": 8,
+          "idle_slots_per_qubit_per_round": 0,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            2,
+            2
+          ],
+          "mid_z_hook_split": [
+            2,
+            2
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "R",
+              "shift": [
+                4,
+                2
+              ],
+              "t": 0
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                2,
+                4
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 3
+            },
+            {
+              "blk": "L",
+              "shift": [
+                2,
+                1
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                6
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                6,
+                1
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                2
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    2,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 4,
+              "raw_wt": 7,
+              "right_wt": 3
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    2,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 4,
+              "raw_wt": 6,
+              "right_wt": 2
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 3,
+              "raw_wt": 5,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    6
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    6,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                6
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                6,
+                7
+              ],
+              "t": 1
+            },
+            {
+              "blk": "R",
+              "shift": [
+                10,
+                7
+              ],
+              "t": 2
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                10,
+                4
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                8,
+                6
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 7
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    6,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    10,
+                    7
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 5,
+              "right_wt": 3
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 3,
+              "right_wt": 1
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    8,
+                    6
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 2,
+              "right_wt": 0
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 1,
+              "raw_wt": 1,
+              "right_wt": 0
+            }
+          ]
+        },
+        "screen_4rd_p0025_block_fail": 0.0,
+        "tXL": [
+          3,
+          4,
+          2,
+          5
+        ],
+        "tXR": [
+          1,
+          7,
+          0,
+          6
+        ],
+        "tZL": [
+          7,
+          0,
+          6,
+          1
+        ],
+        "tZR": [
+          4,
+          2,
+          5,
+          3
+        ]
+      },
+      "schedules_screened_4rd_p0025": 16,
+      "source": "Antigravity R25 AA1.1 / Codex ADDENDUM_01 exact d=12",
+      "valid_schedules_found_by_depth": {
+        "10": 32,
+        "8": 32,
+        "9": 32
+      },
+      "w": 8
+    },
+    "IBM-Gross-144-12-12-w6": {
+      "A": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "B": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "code_d": 12,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "k": 12,
+      "l": 12,
+      "m": 6,
+      "n": 144,
+      "naive_schedule": {
+        "d_circ_ub_3rd": 12,
+        "depth": 7,
+        "fault_propagation": {
+          "depth": 7,
+          "idle_slots_per_qubit_per_round": 1,
+          "max_eff_hook_wt": 3,
+          "mid_x_hook_split": [
+            1,
+            2
+          ],
+          "mid_z_hook_split": [
+            1,
+            2
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "R",
+              "shift": [
+                2,
+                0
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                2
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                1
+              ],
+              "t": 3
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                3
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                0
+              ],
+              "t": 6
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 5,
+              "right_wt": 2
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                3
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                0
+              ],
+              "t": 1
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                4
+              ],
+              "t": 2
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                5
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                10,
+                0
+              ],
+              "t": 6
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 2,
+              "raw_wt": 5,
+              "right_wt": 3
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 1,
+              "raw_wt": 4,
+              "right_wt": 3
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 1,
+              "raw_wt": 2,
+              "right_wt": 1
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 1,
+              "raw_wt": 1,
+              "right_wt": 0
+            }
+          ]
+        },
+        "tXL": [
+          4,
+          3,
+          2
+        ],
+        "tXR": [
+          5,
+          6,
+          1
+        ],
+        "tZL": [
+          0,
+          1,
+          6
+        ],
+        "tZR": [
+          4,
+          3,
+          2
+        ]
+      },
+      "opt_schedule": {
+        "d_circ_ub_3rd": 12,
+        "depth": 7,
+        "fault_propagation": {
+          "depth": 7,
+          "idle_slots_per_qubit_per_round": 1,
+          "max_eff_hook_wt": 3,
+          "mid_x_hook_split": [
+            1,
+            2
+          ],
+          "mid_z_hook_split": [
+            1,
+            2
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "R",
+              "shift": [
+                2,
+                0
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                2
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                0
+              ],
+              "t": 3
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                1
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                3
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                0
+              ],
+              "t": 6
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 5,
+              "right_wt": 2
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                0
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                3
+              ],
+              "t": 1
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                5
+              ],
+              "t": 2
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                4
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                0
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                10,
+                0
+              ],
+              "t": 6
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 2,
+              "raw_wt": 5,
+              "right_wt": 3
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 1,
+              "raw_wt": 4,
+              "right_wt": 3
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    4
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 1,
+              "raw_wt": 2,
+              "right_wt": 1
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 1,
+              "raw_wt": 1,
+              "right_wt": 0
+            }
+          ]
+        },
+        "screen_4rd_p0025_block_fail": 0.0,
+        "tXL": [
+          3,
+          4,
+          2
+        ],
+        "tXR": [
+          5,
+          6,
+          0
+        ],
+        "tZL": [
+          1,
+          0,
+          6
+        ],
+        "tZR": [
+          4,
+          2,
+          3
+        ]
+      },
+      "schedules_screened_4rd_p0025": 12,
+      "source": "Bravyi et al., Nature 627, 778-782 (2024)",
+      "valid_schedules_found_by_depth": {
+        "7": 32
+      },
+      "w": 6
+    },
+    "LYG-144-16-10-w8": {
+      "A": [
+        [
+          0,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "B": [
+        [
+          3,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "code_d": 10,
+      "code_id": "LYG-144-16-10-w8",
+      "k": 16,
+      "l": 12,
+      "m": 6,
+      "n": 144,
+      "naive_schedule": {
+        "d_circ_ub_3rd": 10,
+        "depth": 12,
+        "fault_propagation": {
+          "depth": 12,
+          "idle_slots_per_qubit_per_round": 4,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            0,
+            4
+          ],
+          "mid_z_hook_split": [
+            0,
+            4
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                0
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                5
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                5
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                8,
+                2
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                4,
+                3
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                3
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    8,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    4,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                4
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                4,
+                4
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                8,
+                3
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                3
+              ],
+              "t": 7
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 8
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                0
+              ],
+              "t": 9
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                1
+              ],
+              "t": 10
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                1
+              ],
+              "t": 11
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 7,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 8,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 9,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 10,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ]
+        },
+        "tXL": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "tXR": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZL": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZR": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "opt_schedule": {
+        "d_circ_ub_3rd": 10,
+        "depth": 8,
+        "fault_propagation": {
+          "depth": 8,
+          "idle_slots_per_qubit_per_round": 0,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            2,
+            2
+          ],
+          "mid_z_hook_split": [
+            2,
+            2
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "R",
+              "shift": [
+                4,
+                3
+              ],
+              "t": 0
+            },
+            {
+              "blk": "R",
+              "shift": [
+                8,
+                2
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                5
+              ],
+              "t": 3
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                5
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                0
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                3
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    8,
+                    2
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 4,
+              "raw_wt": 7,
+              "right_wt": 3
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    9,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 4,
+              "raw_wt": 6,
+              "right_wt": 2
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    9,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 3,
+              "raw_wt": 5,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                9,
+                4
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                3
+              ],
+              "t": 1
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                0
+              ],
+              "t": 2
+            },
+            {
+              "blk": "R",
+              "shift": [
+                3,
+                1
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                1
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                0
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                4,
+                4
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                8,
+                3
+              ],
+              "t": 7
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    3,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 5,
+              "right_wt": 3
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 3,
+              "right_wt": 1
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 2,
+              "right_wt": 0
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    8,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 1,
+              "raw_wt": 1,
+              "right_wt": 0
+            }
+          ]
+        },
+        "screen_4rd_p0025_block_fail": 0.008,
+        "tXL": [
+          2,
+          5,
+          4,
+          3
+        ],
+        "tXR": [
+          7,
+          1,
+          0,
+          6
+        ],
+        "tZL": [
+          0,
+          6,
+          7,
+          1
+        ],
+        "tZR": [
+          2,
+          5,
+          4,
+          3
+        ]
+      },
+      "schedules_screened_4rd_p0025": 16,
+      "source": "Lu-Yang-Guo arXiv:2609.06572 (via Codex noise_input.py)",
+      "valid_schedules_found_by_depth": {
+        "10": 32,
+        "8": 32,
+        "9": 32
+      },
+      "w": 8
+    },
+    "Symons-144-14-14-w8": {
+      "A": [
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "B": [
+        [
+          0,
+          5
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "code_d": 14,
+      "code_id": "Symons-144-14-14-w8",
+      "k": 14,
+      "l": 12,
+      "m": 6,
+      "n": 144,
+      "naive_schedule": {
+        "d_circ_ub_3rd": 14,
+        "depth": 12,
+        "fault_propagation": {
+          "depth": 12,
+          "idle_slots_per_qubit_per_round": 4,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            0,
+            4
+          ],
+          "mid_z_hook_split": [
+            0,
+            4
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                6,
+                4
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                5,
+                4
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                0
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                3
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                5
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                8,
+                1
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                5,
+                5
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                4
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    5,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                1
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                4,
+                5
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                7,
+                1
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 7
+            },
+            {
+              "blk": "R",
+              "shift": [
+                6,
+                2
+              ],
+              "t": 8
+            },
+            {
+              "blk": "R",
+              "shift": [
+                7,
+                2
+              ],
+              "t": 9
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                0
+              ],
+              "t": 10
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                3
+              ],
+              "t": 11
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    4,
+                    5
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    7,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    7,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 5,
+              "right_wt": 4
+            },
+            {
+              "after_step": 7,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 0,
+              "raw_wt": 4,
+              "right_wt": 4
+            },
+            {
+              "after_step": 8,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 0,
+              "raw_wt": 3,
+              "right_wt": 3
+            },
+            {
+              "after_step": 9,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 10,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ]
+        },
+        "tXL": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "tXR": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZL": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "tZR": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "opt_schedule": {
+        "d_circ_ub_3rd": 14,
+        "depth": 8,
+        "fault_propagation": {
+          "depth": 8,
+          "idle_slots_per_qubit_per_round": 0,
+          "max_eff_hook_wt": 4,
+          "mid_x_hook_split": [
+            2,
+            2
+          ],
+          "mid_z_hook_split": [
+            2,
+            2
+          ],
+          "x_ancilla_order": [
+            {
+              "blk": "R",
+              "shift": [
+                0,
+                5
+              ],
+              "t": 0
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                4
+              ],
+              "t": 1
+            },
+            {
+              "blk": "L",
+              "shift": [
+                5,
+                4
+              ],
+              "t": 2
+            },
+            {
+              "blk": "L",
+              "shift": [
+                11,
+                3
+              ],
+              "t": 3
+            },
+            {
+              "blk": "L",
+              "shift": [
+                6,
+                4
+              ],
+              "t": 4
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                0
+              ],
+              "t": 5
+            },
+            {
+              "blk": "R",
+              "shift": [
+                5,
+                5
+              ],
+              "t": 6
+            },
+            {
+              "blk": "R",
+              "shift": [
+                8,
+                1
+              ],
+              "t": 7
+            }
+          ],
+          "x_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    5,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    3
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    6,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 4,
+              "raw_wt": 7,
+              "right_wt": 3
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    5,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    11,
+                    3
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    6,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 4,
+              "raw_wt": 6,
+              "right_wt": 2
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    11,
+                    3
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    6,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 3,
+              "raw_wt": 5,
+              "right_wt": 2
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    6,
+                    4
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    0
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 1,
+              "raw_wt": 3,
+              "right_wt": 2
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 0,
+              "raw_wt": 2,
+              "right_wt": 2
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 0,
+              "raw_wt": 1,
+              "right_wt": 1
+            }
+          ],
+          "z_ancilla_order": [
+            {
+              "blk": "L",
+              "shift": [
+                7,
+                1
+              ],
+              "t": 0
+            },
+            {
+              "blk": "L",
+              "shift": [
+                4,
+                5
+              ],
+              "t": 1
+            },
+            {
+              "blk": "R",
+              "shift": [
+                1,
+                3
+              ],
+              "t": 2
+            },
+            {
+              "blk": "R",
+              "shift": [
+                6,
+                2
+              ],
+              "t": 3
+            },
+            {
+              "blk": "R",
+              "shift": [
+                7,
+                2
+              ],
+              "t": 4
+            },
+            {
+              "blk": "R",
+              "shift": [
+                9,
+                0
+              ],
+              "t": 5
+            },
+            {
+              "blk": "L",
+              "shift": [
+                0,
+                1
+              ],
+              "t": 6
+            },
+            {
+              "blk": "L",
+              "shift": [
+                3,
+                2
+              ],
+              "t": 7
+            }
+          ],
+          "z_hooks": [
+            {
+              "after_step": 0,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    4,
+                    5
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 3,
+              "raw_wt": 7,
+              "right_wt": 4
+            },
+            {
+              "after_step": 1,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    1,
+                    3
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 6,
+              "right_wt": 4
+            },
+            {
+              "after_step": 2,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 5,
+              "right_wt": 3
+            },
+            {
+              "after_step": 3,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 4,
+              "left_wt": 2,
+              "raw_wt": 4,
+              "right_wt": 2
+            },
+            {
+              "after_step": 4,
+              "data_qubits": [
+                [
+                  "R",
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 3,
+              "left_wt": 2,
+              "raw_wt": 3,
+              "right_wt": 1
+            },
+            {
+              "after_step": 5,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 2,
+              "left_wt": 2,
+              "raw_wt": 2,
+              "right_wt": 0
+            },
+            {
+              "after_step": 6,
+              "data_qubits": [
+                [
+                  "L",
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              "eff_wt": 1,
+              "left_wt": 1,
+              "raw_wt": 1,
+              "right_wt": 0
+            }
+          ]
+        },
+        "screen_4rd_p0025_block_fail": 0.0,
+        "tXL": [
+          4,
+          2,
+          5,
+          3
+        ],
+        "tXR": [
+          0,
+          7,
+          6,
+          1
+        ],
+        "tZL": [
+          6,
+          1,
+          0,
+          7
+        ],
+        "tZR": [
+          3,
+          4,
+          5,
+          2
+        ]
+      },
+      "schedules_screened_4rd_p0025": 16,
+      "source": "Symons-Rajput-Browne arXiv:2511.13560 / Liu arXiv:2609.36213 Eqs. (12)-(13)",
+      "valid_schedules_found_by_depth": {
+        "10": 32,
+        "8": 32,
+        "9": 32
+      },
+      "w": 8
+    }
+  },
+  "shots_by_p": {
+    "0.0005": 3000,
+    "0.001": 3000,
+    "0.002": 2000,
+    "0.003": 1000,
+    "0.004": 1000
+  },
+  "simulation_engine": "stim 1.16.0 (12-round circuit-level depolarizing noise, 0 nondeterministic detectors) + ldpc.BpOsdDecoder",
+  "simulation_results": [
+    {
+      "block_fail_rate": 0.003,
+      "block_fail_wilson95": [
+        0.001579,
+        0.005692
+      ],
+      "block_fails": 9,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.002,
+      "direct_mean_per_logical_marginal_rate": 0.001563,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        6,
+        4,
+        4,
+        3,
+        6,
+        4,
+        5,
+        3
+      ],
+      "per_round_block_rate": 0.00025,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 71.57
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 11448,
+      "num_detectors": 936,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 22.15
+    },
+    {
+      "block_fail_rate": 0.000333,
+      "block_fail_wilson95": [
+        5.9e-05,
+        0.001886
+      ],
+      "block_fails": 1,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.000333,
+      "direct_mean_per_logical_marginal_rate": 0.000167,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "per_round_block_rate": 2.8e-05,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 133.16
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 39.14
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "decoder_tag": "OSD_0",
+      "depth": 7,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 8784,
+      "num_detectors": 936,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 11.19
+    },
+    {
+      "block_fail_rate": 0.021667,
+      "block_fail_wilson95": [
+        0.017036,
+        0.027521
+      ],
+      "block_fails": 65,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.011333,
+      "direct_mean_per_logical_marginal_rate": 0.007417,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        22,
+        22,
+        5,
+        4,
+        5,
+        7,
+        23,
+        26,
+        34,
+        29,
+        30,
+        34,
+        32,
+        25,
+        25,
+        33
+      ],
+      "per_round_block_rate": 0.001824,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 107.85
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 27.5
+    },
+    {
+      "block_fail_rate": 0.000667,
+      "block_fail_wilson95": [
+        0.000183,
+        0.002428
+      ],
+      "block_fails": 2,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.000667,
+      "direct_mean_per_logical_marginal_rate": 0.00031,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "per_round_block_rate": 5.6e-05,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 74.23
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.0005,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20261202,
+      "shots": 3000,
+      "wall_s": 24.95
+    },
+    {
+      "block_fail_rate": 0.027333,
+      "block_fail_wilson95": [
+        0.022076,
+        0.0338
+      ],
+      "block_fails": 82,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.015333,
+      "direct_mean_per_logical_marginal_rate": 0.014021,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        43,
+        41,
+        46,
+        45,
+        39,
+        36,
+        45,
+        39,
+        42,
+        45,
+        39,
+        44,
+        42,
+        45,
+        42,
+        40
+      ],
+      "per_round_block_rate": 0.002307,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 140.28
+    },
+    {
+      "block_fail_rate": 0.000333,
+      "block_fail_wilson95": [
+        5.9e-05,
+        0.001886
+      ],
+      "block_fails": 1,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.000333,
+      "direct_mean_per_logical_marginal_rate": 0.000188,
+      "num_dem_errors": 11448,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "per_round_block_rate": 2.8e-05,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 32.03
+    },
+    {
+      "block_fail_rate": 0.004,
+      "block_fail_wilson95": [
+        0.00229,
+        0.006979
+      ],
+      "block_fails": 12,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.002667,
+      "direct_mean_per_logical_marginal_rate": 0.001708,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        6,
+        4,
+        2,
+        3,
+        5,
+        7,
+        3,
+        7,
+        2,
+        6,
+        5,
+        5,
+        7,
+        7,
+        5,
+        5,
+        6,
+        5,
+        4,
+        7,
+        3,
+        8,
+        6,
+        5
+      ],
+      "per_round_block_rate": 0.000334,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 142.08
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 68.22
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "decoder_tag": "OSD_0",
+      "depth": 7,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 8784,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 18.64
+    },
+    {
+      "block_fail_rate": 0.106667,
+      "block_fail_wilson95": [
+        0.096119,
+        0.11822
+      ],
+      "block_fails": 320,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.060333,
+      "direct_mean_per_logical_marginal_rate": 0.043792,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        131,
+        155,
+        75,
+        61,
+        58,
+        70,
+        134,
+        155,
+        147,
+        166,
+        170,
+        181,
+        146,
+        148,
+        150,
+        155
+      ],
+      "per_round_block_rate": 0.009356,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 116.97
+    },
+    {
+      "block_fail_rate": 0.000667,
+      "block_fail_wilson95": [
+        0.000183,
+        0.002428
+      ],
+      "block_fails": 2,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.000667,
+      "direct_mean_per_logical_marginal_rate": 0.000312,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "per_round_block_rate": 5.6e-05,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 38.55
+    },
+    {
+      "block_fail_rate": 0.011333,
+      "block_fail_wilson95": [
+        0.008122,
+        0.015795
+      ],
+      "block_fails": 34,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.006667,
+      "direct_mean_per_logical_marginal_rate": 0.005881,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        17,
+        19,
+        20,
+        15,
+        16,
+        15,
+        19,
+        17,
+        19,
+        17,
+        18,
+        18,
+        17,
+        20
+      ],
+      "per_round_block_rate": 0.000949,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 101.82
+    },
+    {
+      "block_fail_rate": 0.0,
+      "block_fail_wilson95": [
+        0.0,
+        0.001279
+      ],
+      "block_fails": 0,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0,
+      "direct_mean_per_logical_marginal_rate": 0.0,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.001,
+      "per_logical_fail_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_round_block_rate": 0.0,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20271209,
+      "shots": 3000,
+      "wall_s": 46.51
+    },
+    {
+      "block_fail_rate": 0.333,
+      "block_fail_wilson95": [
+        0.312683,
+        0.353957
+      ],
+      "block_fails": 666,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.177,
+      "direct_mean_per_logical_marginal_rate": 0.16525,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        323,
+        322,
+        343,
+        331,
+        316,
+        339,
+        315,
+        338,
+        321,
+        342,
+        304,
+        333,
+        353,
+        328,
+        326,
+        354
+      ],
+      "per_round_block_rate": 0.033184,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 232.41
+    },
+    {
+      "block_fail_rate": 0.005,
+      "block_fail_wilson95": [
+        0.002718,
+        0.00918
+      ],
+      "block_fails": 10,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.004,
+      "direct_mean_per_logical_marginal_rate": 0.002781,
+      "num_dem_errors": 11448,
+      "num_detectors": 936,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        4,
+        3,
+        5,
+        5,
+        7,
+        7,
+        4,
+        7,
+        8,
+        5,
+        4,
+        5,
+        6,
+        6,
+        6,
+        7
+      ],
+      "per_round_block_rate": 0.000418,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 44.59
+    },
+    {
+      "block_fail_rate": 0.203,
+      "block_fail_wilson95": [
+        0.185949,
+        0.22119
+      ],
+      "block_fails": 406,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.107,
+      "direct_mean_per_logical_marginal_rate": 0.098917,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        201,
+        201,
+        198,
+        183,
+        207,
+        208,
+        200,
+        192,
+        186,
+        205,
+        165,
+        194,
+        204,
+        194,
+        200,
+        203,
+        203,
+        203,
+        192,
+        196,
+        214,
+        210,
+        205,
+        184
+      ],
+      "per_round_block_rate": 0.018731,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 360.0
+    },
+    {
+      "block_fail_rate": 0.001,
+      "block_fail_wilson95": [
+        0.000274,
+        0.003639
+      ],
+      "block_fails": 2,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.001,
+      "direct_mean_per_logical_marginal_rate": 0.000417,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "per_round_block_rate": 8.3e-05,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 58.52
+    },
+    {
+      "block_fail_rate": 0.002,
+      "block_fail_wilson95": [
+        0.000778,
+        0.005131
+      ],
+      "block_fails": 4,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "decoder_tag": "OSD_0",
+      "depth": 7,
+      "direct_max_per_logical_marginal_rate": 0.0015,
+      "direct_mean_per_logical_marginal_rate": 0.001083,
+      "num_dem_errors": 8784,
+      "num_detectors": 936,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        3,
+        2,
+        3,
+        1,
+        2,
+        3,
+        0,
+        3,
+        3,
+        2,
+        1,
+        3
+      ],
+      "per_round_block_rate": 0.000167,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 21.08
+    },
+    {
+      "block_fail_rate": 0.5665,
+      "block_fail_wilson95": [
+        0.544675,
+        0.58807
+      ],
+      "block_fails": 1133,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.2895,
+      "direct_mean_per_logical_marginal_rate": 0.255219,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        539,
+        548,
+        388,
+        373,
+        367,
+        363,
+        577,
+        564,
+        512,
+        561,
+        547,
+        559,
+        569,
+        579,
+        560,
+        561
+      ],
+      "per_round_block_rate": 0.067285,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 188.56
+    },
+    {
+      "block_fail_rate": 0.0135,
+      "block_fail_wilson95": [
+        0.009294,
+        0.019571
+      ],
+      "block_fails": 27,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.009,
+      "direct_mean_per_logical_marginal_rate": 0.0065,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        13,
+        11,
+        4,
+        5,
+        10,
+        16,
+        11,
+        17,
+        15,
+        16,
+        13,
+        15,
+        17,
+        14,
+        13,
+        18
+      ],
+      "per_round_block_rate": 0.001132,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 48.54
+    },
+    {
+      "block_fail_rate": 0.247,
+      "block_fail_wilson95": [
+        0.228596,
+        0.266374
+      ],
+      "block_fails": 494,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.132,
+      "direct_mean_per_logical_marginal_rate": 0.121679,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        230,
+        245,
+        245,
+        241,
+        243,
+        244,
+        233,
+        243,
+        239,
+        251,
+        264,
+        242,
+        242,
+        245
+      ],
+      "per_round_block_rate": 0.023364,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 206.02
+    },
+    {
+      "block_fail_rate": 0.004,
+      "block_fail_wilson95": [
+        0.002028,
+        0.007873
+      ],
+      "block_fails": 8,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.0025,
+      "direct_mean_per_logical_marginal_rate": 0.001893,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.002,
+      "per_logical_fail_counts": [
+        4,
+        5,
+        3,
+        2,
+        5,
+        2,
+        2,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        5
+      ],
+      "per_round_block_rate": 0.000334,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20281216,
+      "shots": 2000,
+      "wall_s": 41.31
+    },
+    {
+      "block_fail_rate": 0.821,
+      "block_fail_wilson95": [
+        0.796025,
+        0.843518
+      ],
+      "block_fails": 821,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.432,
+      "direct_mean_per_logical_marginal_rate": 0.413187,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        421,
+        409,
+        427,
+        422,
+        385,
+        380,
+        419,
+        430,
+        392,
+        432,
+        415,
+        420,
+        416,
+        398,
+        417,
+        428
+      ],
+      "per_round_block_rate": 0.133561,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 571.61
+    },
+    {
+      "block_fail_rate": 0.092,
+      "block_fail_wilson95": [
+        0.075614,
+        0.111509
+      ],
+      "block_fails": 92,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.055,
+      "direct_mean_per_logical_marginal_rate": 0.045875,
+      "num_dem_errors": 11448,
+      "num_detectors": 936,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        50,
+        42,
+        51,
+        47,
+        46,
+        39,
+        40,
+        55,
+        46,
+        41,
+        44,
+        50,
+        43,
+        43,
+        52,
+        45
+      ],
+      "per_round_block_rate": 0.00801,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 54.44
+    },
+    {
+      "block_fail_rate": 0.772,
+      "block_fail_wilson95": [
+        0.744985,
+        0.796933
+      ],
+      "block_fails": 772,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.405,
+      "direct_mean_per_logical_marginal_rate": 0.380417,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        359,
+        383,
+        385,
+        380,
+        365,
+        396,
+        373,
+        400,
+        358,
+        360,
+        400,
+        405,
+        355,
+        369,
+        391,
+        375,
+        403,
+        399,
+        388,
+        389,
+        372,
+        377,
+        366,
+        382
+      ],
+      "per_round_block_rate": 0.115914,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 1269.99
+    },
+    {
+      "block_fail_rate": 0.056,
+      "block_fail_wilson95": [
+        0.043375,
+        0.072023
+      ],
+      "block_fails": 56,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.035,
+      "direct_mean_per_logical_marginal_rate": 0.025792,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        20,
+        33,
+        20,
+        27,
+        26,
+        30,
+        20,
+        25,
+        25,
+        29,
+        26,
+        26,
+        29,
+        28,
+        22,
+        23,
+        20,
+        35,
+        23,
+        28,
+        24,
+        26,
+        32,
+        22
+      ],
+      "per_round_block_rate": 0.004791,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 105.49
+    },
+    {
+      "block_fail_rate": 0.034,
+      "block_fail_wilson95": [
+        0.024431,
+        0.047135
+      ],
+      "block_fails": 34,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "decoder_tag": "OSD_0",
+      "depth": 7,
+      "direct_max_per_logical_marginal_rate": 0.024,
+      "direct_mean_per_logical_marginal_rate": 0.016333,
+      "num_dem_errors": 8784,
+      "num_detectors": 936,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        15,
+        15,
+        16,
+        24,
+        11,
+        16,
+        20,
+        13,
+        16,
+        14,
+        17,
+        19
+      ],
+      "per_round_block_rate": 0.002878,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 11.61
+    },
+    {
+      "block_fail_rate": 0.923,
+      "block_fail_wilson95": [
+        0.90481,
+        0.937952
+      ],
+      "block_fails": 923,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.481,
+      "direct_mean_per_logical_marginal_rate": 0.447375,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        466,
+        452,
+        403,
+        428,
+        415,
+        415,
+        453,
+        457,
+        464,
+        449,
+        442,
+        467,
+        465,
+        464,
+        481,
+        437
+      ],
+      "per_round_block_rate": 0.192379,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 310.35
+    },
+    {
+      "block_fail_rate": 0.122,
+      "block_fail_wilson95": [
+        0.103149,
+        0.143744
+      ],
+      "block_fails": 122,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.067,
+      "direct_mean_per_logical_marginal_rate": 0.05375,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        63,
+        63,
+        34,
+        43,
+        39,
+        39,
+        66,
+        57,
+        55,
+        50,
+        64,
+        67,
+        55,
+        52,
+        56,
+        57
+      ],
+      "per_round_block_rate": 0.010784,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 55.3
+    },
+    {
+      "block_fail_rate": 0.745,
+      "block_fail_wilson95": [
+        0.717083,
+        0.771041
+      ],
+      "block_fails": 745,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.388,
+      "direct_mean_per_logical_marginal_rate": 0.374714,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        362,
+        379,
+        377,
+        385,
+        366,
+        370,
+        373,
+        368,
+        379,
+        375,
+        366,
+        374,
+        384,
+        388
+      ],
+      "per_round_block_rate": 0.10763,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 564.37
+    },
+    {
+      "block_fail_rate": 0.072,
+      "block_fail_wilson95": [
+        0.057564,
+        0.089712
+      ],
+      "block_fails": 72,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.038,
+      "direct_mean_per_logical_marginal_rate": 0.035786,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.003,
+      "per_logical_fail_counts": [
+        37,
+        35,
+        38,
+        30,
+        38,
+        36,
+        32,
+        38,
+        35,
+        36,
+        38,
+        35,
+        35,
+        38
+      ],
+      "per_round_block_rate": 0.006208,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20291223,
+      "shots": 1000,
+      "wall_s": 61.27
+    },
+    {
+      "block_fail_rate": 0.987,
+      "block_fail_wilson95": [
+        0.977886,
+        0.992387
+      ],
+      "block_fails": 987,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.513,
+      "direct_mean_per_logical_marginal_rate": 0.487937,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        498,
+        488,
+        474,
+        482,
+        479,
+        502,
+        513,
+        496,
+        475,
+        484,
+        482,
+        502,
+        501,
+        460,
+        507,
+        464
+      ],
+      "per_round_block_rate": 0.303648,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 1362.44
+    },
+    {
+      "block_fail_rate": 0.375,
+      "block_fail_wilson95": [
+        0.345526,
+        0.40543
+      ],
+      "block_fails": 375,
+      "code_id": "AGY-BB-144-16-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.203,
+      "direct_mean_per_logical_marginal_rate": 0.186188,
+      "num_dem_errors": 11448,
+      "num_detectors": 936,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        182,
+        183,
+        194,
+        177,
+        187,
+        172,
+        179,
+        188,
+        188,
+        191,
+        182,
+        199,
+        181,
+        170,
+        203,
+        203
+      ],
+      "per_round_block_rate": 0.03841,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 247.75
+    },
+    {
+      "block_fail_rate": 0.986,
+      "block_fail_wilson95": [
+        0.976638,
+        0.991642
+      ],
+      "block_fails": 986,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.511,
+      "direct_mean_per_logical_marginal_rate": 0.491708,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        498,
+        481,
+        487,
+        509,
+        488,
+        496,
+        491,
+        487,
+        506,
+        494,
+        482,
+        488,
+        491,
+        467,
+        484,
+        498,
+        483,
+        511,
+        493,
+        498,
+        501,
+        486,
+        500,
+        482
+      ],
+      "per_round_block_rate": 0.299335,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 3933.95
+    },
+    {
+      "block_fail_rate": 0.34,
+      "block_fail_wilson95": [
+        0.311302,
+        0.369923
+      ],
+      "block_fails": 340,
+      "code_id": "AGY-BB-192-24-12-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.191,
+      "direct_mean_per_logical_marginal_rate": 0.165708,
+      "num_dem_errors": 16320,
+      "num_detectors": 1248,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        179,
+        164,
+        157,
+        163,
+        172,
+        170,
+        160,
+        159,
+        169,
+        161,
+        154,
+        142,
+        191,
+        170,
+        175,
+        166,
+        173,
+        156,
+        156,
+        181,
+        165,
+        165,
+        170,
+        159
+      ],
+      "per_round_block_rate": 0.034034,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 628.1
+    },
+    {
+      "block_fail_rate": 0.186,
+      "block_fail_wilson95": [
+        0.163101,
+        0.211302
+      ],
+      "block_fails": 186,
+      "code_id": "IBM-Gross-144-12-12-w6",
+      "decoder_tag": "OSD_0",
+      "depth": 7,
+      "direct_max_per_logical_marginal_rate": 0.098,
+      "direct_mean_per_logical_marginal_rate": 0.089083,
+      "num_dem_errors": 8784,
+      "num_detectors": 936,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        96,
+        95,
+        86,
+        98,
+        89,
+        82,
+        81,
+        86,
+        97,
+        88,
+        90,
+        81
+      ],
+      "per_round_block_rate": 0.017003,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 23.69
+    },
+    {
+      "block_fail_rate": 0.991,
+      "block_fail_wilson95": [
+        0.982984,
+        0.995258
+      ],
+      "block_fails": 991,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.526,
+      "direct_mean_per_logical_marginal_rate": 0.496812,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        504,
+        504,
+        510,
+        471,
+        476,
+        517,
+        484,
+        509,
+        496,
+        503,
+        474,
+        496,
+        526,
+        501,
+        490,
+        488
+      ],
+      "per_round_block_rate": 0.324664,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 679.15
+    },
+    {
+      "block_fail_rate": 0.466,
+      "block_fail_wilson95": [
+        0.435271,
+        0.496989
+      ],
+      "block_fails": 466,
+      "code_id": "LYG-144-16-10-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.261,
+      "direct_mean_per_logical_marginal_rate": 0.22125,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        215,
+        227,
+        184,
+        194,
+        181,
+        179,
+        227,
+        241,
+        228,
+        223,
+        221,
+        241,
+        249,
+        230,
+        261,
+        239
+      ],
+      "per_round_block_rate": 0.050937,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 207.56
+    },
+    {
+      "block_fail_rate": 0.973,
+      "block_fail_wilson95": [
+        0.961001,
+        0.981379
+      ],
+      "block_fails": 973,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 12,
+      "direct_max_per_logical_marginal_rate": 0.505,
+      "direct_mean_per_logical_marginal_rate": 0.4845,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        485,
+        486,
+        471,
+        494,
+        476,
+        480,
+        483,
+        473,
+        487,
+        495,
+        505,
+        500,
+        482,
+        466
+      ],
+      "per_round_block_rate": 0.259917,
+      "rounds": 12,
+      "schedule": "naive",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 1419.72
+    },
+    {
+      "block_fail_rate": 0.339,
+      "block_fail_wilson95": [
+        0.310327,
+        0.368906
+      ],
+      "block_fails": 339,
+      "code_id": "Symons-144-14-14-w8",
+      "decoder_tag": "OSD_0",
+      "depth": 8,
+      "direct_max_per_logical_marginal_rate": 0.19,
+      "direct_mean_per_logical_marginal_rate": 0.170286,
+      "num_dem_errors": 12240,
+      "num_detectors": 936,
+      "p": 0.004,
+      "per_logical_fail_counts": [
+        182,
+        183,
+        176,
+        169,
+        162,
+        169,
+        190,
+        157,
+        169,
+        163,
+        154,
+        161,
+        175,
+        174
+      ],
+      "per_round_block_rate": 0.033912,
+      "rounds": 12,
+      "schedule": "opt",
+      "seed": 20301230,
+      "shots": 1000,
+      "wall_s": 312.91
+    }
+  ],
+  "timestamp": "2026-12-02T12:29:03",
+  "title": "Hook-Aware CNOT Schedule Optimizer & Matched 12-Round Stim + BP+OSD Circuit-Level Memory Simulation (5 BB Codes)",
+  "uploaded": false,
+  "verdict": "STANDS",
+  "w8_opt_beats_gross_block_p001": false,
+  "w8_opt_beats_gross_marginal_p001": false,
+  "wall_s": 4309.61
+}

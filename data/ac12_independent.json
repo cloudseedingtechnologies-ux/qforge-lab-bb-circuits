@@ -1,0 +1,233 @@
+{
+ "AGY144": {
+  "HX_ctl_le8_noblock_L": {
+   "rc": 10,
+   "status": "SAT",
+   "tag": "ctl_le8_noblock",
+   "vars_true_first144": [
+    0,
+    25,
+    45,
+    58,
+    117,
+    125,
+    134,
+    138
+   ]
+  },
+  "HX_ctl_le8_noblock_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "ctl_le8_noblock"
+  },
+  "HX_le7_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HX_le7_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HX_w8extra_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "HX_w8extra_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "HZ_ctl_le8_noblock_L": {
+   "rc": 10,
+   "status": "SAT",
+   "tag": "ctl_le8_noblock",
+   "vars_true_first144": [
+    0,
+    51,
+    55,
+    70,
+    72,
+    92,
+    117,
+    137
+   ]
+  },
+  "HZ_ctl_le8_noblock_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "ctl_le8_noblock"
+  },
+  "HZ_le7_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HZ_le7_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HZ_w8extra_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "HZ_w8extra_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "hist_HX": {
+   "0": 1836,
+   "1": 576,
+   "2": 144
+  },
+  "hist_HZ": {
+   "0": 1836,
+   "1": 576,
+   "2": 144
+  },
+  "k": 16,
+  "n": 144,
+  "orth": true,
+  "rank_HX": 64,
+  "rank_HZ": 64,
+  "uniq_HX": 72,
+  "uniq_HZ": 72,
+  "wts_HX": [
+   8
+  ],
+  "wts_HZ": [
+   8
+  ]
+ },
+ "QEC144": {
+  "HX_ctl_le8_noblock_L": {
+   "rc": 10,
+   "status": "SAT",
+   "tag": "ctl_le8_noblock",
+   "vars_true_first144": [
+    0,
+    1,
+    56,
+    73,
+    99,
+    107,
+    111,
+    138
+   ]
+  },
+  "HX_ctl_le8_noblock_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "ctl_le8_noblock"
+  },
+  "HX_le7_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HX_le7_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HX_w8extra_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "HX_w8extra_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "HZ_ctl_le8_noblock_L": {
+   "rc": 10,
+   "status": "SAT",
+   "tag": "ctl_le8_noblock",
+   "vars_true_first144": [
+    0,
+    33,
+    37,
+    45,
+    71,
+    88,
+    138,
+    143
+   ]
+  },
+  "HZ_ctl_le8_noblock_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "ctl_le8_noblock"
+  },
+  "HZ_le7_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HZ_le7_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "le7"
+  },
+  "HZ_w8extra_L": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "HZ_w8extra_R": {
+   "drat_verified": true,
+   "rc": 20,
+   "status": "UNSAT",
+   "tag": "w8extra"
+  },
+  "hist_HX": {
+   "0": 1692,
+   "1": 792,
+   "2": 72
+  },
+  "hist_HZ": {
+   "0": 1692,
+   "1": 792,
+   "2": 72
+  },
+  "k": 16,
+  "n": 144,
+  "orth": true,
+  "rank_HX": 64,
+  "rank_HZ": 64,
+  "uniq_HX": 72,
+  "uniq_HZ": 72,
+  "wts_HX": [
+   8
+  ],
+  "wts_HZ": [
+   8
+  ]
+ },
+ "hist_differs": true
+}

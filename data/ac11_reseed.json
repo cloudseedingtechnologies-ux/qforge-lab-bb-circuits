@@ -1,0 +1,54 @@
+[
+ {
+  "code": "AGY-BB-144-16-12-w8",
+  "sched": "opt",
+  "p": 0.002,
+  "shots": 2000,
+  "fresh_fails": 7,
+  "cert_fails": 10,
+  "cert_shots": 2000,
+  "fresh_wilson": [
+   0.001696,
+   0.007207
+  ]
+ },
+ {
+  "code": "AGY-BB-144-16-12-w8",
+  "sched": "naive",
+  "p": 0.002,
+  "shots": 2000,
+  "fresh_fails": 655,
+  "cert_fails": 666,
+  "cert_shots": 2000,
+  "fresh_wilson": [
+   0.30728,
+   0.348381
+  ]
+ },
+ {
+  "code": "IBM-Gross-144-12-12-w6",
+  "sched": "opt",
+  "p": 0.003,
+  "shots": 1000,
+  "fresh_fails": 26,
+  "cert_fails": 34,
+  "cert_shots": 1000,
+  "fresh_wilson": [
+   0.017804,
+   0.037824
+  ]
+ },
+ {
+  "code": "AGY-BB-144-16-12-w8",
+  "sched": "opt",
+  "p": 0.003,
+  "shots": 1000,
+  "fresh_fails": 72,
+  "cert_fails": 92,
+  "cert_shots": 1000,
+  "fresh_wilson": [
+   0.057564,
+   0.089712
+  ]
+ }
+]
