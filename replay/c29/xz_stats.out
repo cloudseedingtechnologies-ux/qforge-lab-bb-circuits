@@ -1,0 +1,15 @@
+wilson_mismatches 0
+X p=0.0015 Symons-144-14-14-w8: 7 vs IBM 0  disjoint=False  exact_p=1.56e-02
+X p=0.0015 AGY-BB-192-24-12-w8: 13 vs IBM 0  disjoint=True  exact_p=2.44e-04
+X p=0.0020 Symons-144-14-14-w8: 29 vs IBM 6  disjoint=True  exact_p=1.17e-04
+X p=0.0020 AGY-BB-192-24-12-w8: 35 vs IBM 6  disjoint=True  exact_p=4.87e-06
+Z p=0.0015 Symons-144-14-14-w8: 0 vs IBM 0  disjoint=False  exact_p=1.00e+00
+Z p=0.0015 AGY-BB-192-24-12-w8: 6 vs IBM 0  disjoint=False  exact_p=3.12e-02
+Z p=0.0020 Symons-144-14-14-w8: 14 vs IBM 7  disjoint=False  exact_p=1.89e-01
+Z p=0.0020 AGY-BB-192-24-12-w8: 36 vs IBM 7  disjoint=True  exact_p=8.96e-06
+X-vs-Z IBM-Gross-144-12-12-w6 p=0.0015: X 0 Z 0  CI_overlap=True  exact_p=1.000
+X-vs-Z IBM-Gross-144-12-12-w6 p=0.0020: X 6 Z 7  CI_overlap=True  exact_p=1.000
+X-vs-Z Symons-144-14-14-w8 p=0.0015: X 7 Z 0  CI_overlap=True  exact_p=0.016
+X-vs-Z Symons-144-14-14-w8 p=0.0020: X 29 Z 14  CI_overlap=True  exact_p=0.032
+X-vs-Z AGY-BB-192-24-12-w8 p=0.0015: X 13 Z 6  CI_overlap=True  exact_p=0.167
+X-vs-Z AGY-BB-192-24-12-w8 p=0.0020: X 35 Z 36  CI_overlap=True  exact_p=1.000

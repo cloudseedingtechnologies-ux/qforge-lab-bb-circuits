@@ -1,0 +1,326 @@
+{
+ "n": 53,
+ "verified": 53,
+ "sha_ok": 53,
+ "bytes": 1932170237,
+ "leaves": [
+  {
+   "tag": "Symons192_ae_w12_L0004_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 44394410
+  },
+  {
+   "tag": "Symons192_ae_w12_L0010_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 48475308
+  },
+  {
+   "tag": "Symons192_ae_w12_L0014_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 4508163
+  },
+  {
+   "tag": "Symons192_ae_w12_L0021_d5",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 39342371
+  },
+  {
+   "tag": "Symons192_ae_w12_L0031_d6",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 70980262
+  },
+  {
+   "tag": "Symons192_ae_w12_L0039_d7",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 33423780
+  },
+  {
+   "tag": "Symons192_ae_w12_L0047_d7",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 5419323
+  },
+  {
+   "tag": "Symons192_ae_w12_L0055_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 4182829
+  },
+  {
+   "tag": "Symons192_ae_w12_L0061_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 25918455
+  },
+  {
+   "tag": "Symons192_ae_w12_L0067_d9",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 20737696
+  },
+  {
+   "tag": "Symons192_ae_w12_L0073_d9",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 23772887
+  },
+  {
+   "tag": "Symons192_ae_w12_L0078_d10",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 62128254
+  },
+  {
+   "tag": "Symons192_ae_w12_L0083_d11",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 52362593
+  },
+  {
+   "tag": "Symons192_ae_w12_secR",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 218347
+  },
+  {
+   "tag": "Symons192_ae_w12_L0006_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 23554619
+  },
+  {
+   "tag": "Symons192_ae_w12_L0011_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 39175360
+  },
+  {
+   "tag": "Symons192_ae_w12_L0015_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 13143924
+  },
+  {
+   "tag": "Symons192_ae_w12_L0023_d5",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 41090392
+  },
+  {
+   "tag": "Symons192_ae_w12_L0033_d6",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 18326031
+  },
+  {
+   "tag": "Symons192_ae_w12_L0041_d7",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 36308435
+  },
+  {
+   "tag": "Symons192_ae_w12_L0049_d7",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 16232749
+  },
+  {
+   "tag": "Symons192_ae_w12_L0056_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 84796823
+  },
+  {
+   "tag": "Symons192_ae_w12_L0063_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 39081010
+  },
+  {
+   "tag": "Symons192_ae_w12_L0068_d9",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 74743599
+  },
+  {
+   "tag": "Symons192_ae_w12_L0074_d9",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 69138944
+  },
+  {
+   "tag": "Symons192_ae_w12_L0079_d10",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 60689357
+  },
+  {
+   "tag": "Symons192_ae_w12_L0085_d12",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 25110173
+  },
+  {
+   "tag": "Symons192_ae_w12_L0007_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 68880172
+  },
+  {
+   "tag": "Symons192_ae_w12_L0012_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 8434905
+  },
+  {
+   "tag": "Symons192_ae_w12_L0016_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 1465964
+  },
+  {
+   "tag": "Symons192_ae_w12_L0025_d5",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 35396691
+  },
+  {
+   "tag": "Symons192_ae_w12_L0035_d6",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 31934091
+  },
+  {
+   "tag": "Symons192_ae_w12_L0043_d7",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 76388158
+  },
+  {
+   "tag": "Symons192_ae_w12_L0051_d7",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 17300309
+  },
+  {
+   "tag": "Symons192_ae_w12_L0059_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 17587803
+  },
+  {
+   "tag": "Symons192_ae_w12_L0064_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 60508880
+  },
+  {
+   "tag": "Symons192_ae_w12_L0069_d9",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 16129195
+  },
+  {
+   "tag": "Symons192_ae_w12_L0075_d9",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 24398671
+  },
+  {
+   "tag": "Symons192_ae_w12_L0081_d10",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 26614787
+  },
+  {
+   "tag": "Symons192_ae_w12_L0087_d13",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 33635048
+  },
+  {
+   "tag": "Symons192_ae_w12_L0008_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 6275280
+  },
+  {
+   "tag": "Symons192_ae_w12_L0013_d4",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 48329047
+  },
+  {
+   "tag": "Symons192_ae_w12_L0019_d5",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 52611329
+  },
+  {
+   "tag": "Symons192_ae_w12_L0027_d6",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 33150168
+  },
+  {
+   "tag": "Symons192_ae_w12_L0037_d6",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 13711809
+  },
+  {
+   "tag": "Symons192_ae_w12_L0045_d7",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 37844752
+  },
+  {
+   "tag": "Symons192_ae_w12_L0053_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 15155226
+  },
+  {
+   "tag": "Symons192_ae_w12_L0060_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 66494474
+  },
+  {
+   "tag": "Symons192_ae_w12_L0065_d8",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 6087988
+  },
+  {
+   "tag": "Symons192_ae_w12_L0071_d9",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 82011135
+  },
+  {
+   "tag": "Symons192_ae_w12_L0077_d10",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 15965742
+  },
+  {
+   "tag": "Symons192_ae_w12_L0082_d10",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 69230011
+  },
+  {
+   "tag": "Symons192_ae_w12_L0088_d13",
+   "verified": true,
+   "sha_ok": true,
+   "bytes": 89372508
+  }
+ ]
+}
